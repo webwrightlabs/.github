@@ -1,8 +1,8 @@
 # Webwright Labs
 
-**The whole technical side of your website, handled.**
+**AI and web engineering studio. Accessible, fast and secure websites.**
 
-Webwright Labs is a web engineering studio led by [Abdullah Shabbir](https://github.com/BuildWithAbdullah). We build AI into websites and workflows, and we make sites accessible, fast and secure. We have worked on 100+ websites for businesses in the United States and beyond, on WordPress, Shopify, Wix, Squarespace, Webflow and React.
+Webwright Labs is an AI and web engineering studio led by [Abdullah Shabbir](https://github.com/BuildWithAbdullah). We build AI into websites and workflows, and we make websites accessible, fast and secure. We have worked on 100+ websites for businesses in the United States and beyond, on WordPress, Shopify, Wix, Squarespace, Webflow and React.
 
 ## What we do
 
